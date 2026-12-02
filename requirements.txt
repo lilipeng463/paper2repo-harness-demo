@@ -1,0 +1,3 @@
+openai>=1.65.4
+tqdm
+tiktoken>=0.9.0
